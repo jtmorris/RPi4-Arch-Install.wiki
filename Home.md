@@ -13,6 +13,7 @@ Insert the microSD card into a Raspberry Pi 4 with an ethernet cable connected. 
    ```
    pacman-key --init
    pacman-key --populate archlinuxarm
+   pacman -Syuu
    ```
 * Set timezone with the following commands, replacing *Region* and *City* with yours:
    ```
@@ -29,8 +30,6 @@ Insert the microSD card into a Raspberry Pi 4 with an ethernet cable connected. 
    ::1		localhost
    127.0.1.1	NEW-HOSTNAME.localdomain	NEW-HOSTNAME
    ```
-* Update system.
-   * `pacman -Syuu`
 * Disable those annoying "audit" messages.
    * `echo "audit=0" >> /boot/cmdline.txt`
    * `systemctl mask systemd-journald-audit.socket`
