@@ -11,7 +11,7 @@ These instructions will showcase installing `yay`, and the remainder of this gui
    sudo pacman -S base-devel git
    ```
 
-**Install trizen:**
+**Install yay:**
    ```
    git clone https://aur.archlinux.org/yay.git
    cd yay
