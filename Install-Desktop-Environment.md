@@ -5,7 +5,7 @@ This page will describe installing XFCE. Most desktop environments should have s
 Arch has package groups that make this easy-peasy.
 
 ```
-sudo powerpill -S xorg xfce4
+sudo powerpill -S xorg xfce4 xf86-video-fbdev
 ```
 
 ## Install Display Manager
