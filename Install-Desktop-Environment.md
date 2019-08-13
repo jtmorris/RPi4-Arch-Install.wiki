@@ -2,10 +2,10 @@
 This page will describe installing XFCE. Most desktop environments should have similar procedures and clear instructions on the Arch Wiki. So go there. This is just to get you rolling.
 
 ## Install Display Server and Desktop Environment
-Arch has package groups that make this easy-peasy.
+Arch has package groups that make XOrg and XFCE easy-peasy. We'll just need a display driver and network manager stuff too.
 
 ```
-sudo powerpill -S xorg xfce4 xfce4-goodies xf86-video-fbdev networkmanager
+sudo powerpill -S xf86-video-fbdev networkmanager network-manager-applet xorg xfce4 xfce4-goodies 
 ```
 
 ## Install Display Manager
@@ -14,9 +14,10 @@ There are many to choose from. I've had good luck with LightDM, and it just work
 sudo powerpill -S lightdm-gtk-greeter
 ```
 
-## Enable Service
+## Enable Some Services
 ```
 sudo systemctl enable lightdm.service
+sudo systemctl enable NetworkManager
 ```
 
 ## Reboot
