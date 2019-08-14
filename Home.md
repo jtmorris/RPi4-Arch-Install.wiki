@@ -15,6 +15,10 @@ Insert the microSD card into a Raspberry Pi 4 with an ethernet cable connected. 
    pacman-key --populate archlinuxarm
    pacman -Syuu
    ```
+* Enable bash auto-completion to make the remaining commands easier to type.
+   ```
+   pacman -S bash-completion
+   ```
 * Set timezone with the following commands, replacing *Region* and *City* with yours:
    ```
     ln -sf /usr/share/zoneinfo/Region/City /etc/localtime
