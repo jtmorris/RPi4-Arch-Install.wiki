@@ -19,6 +19,10 @@ These instructions will showcase installing `yay`, and the remainder of this gui
    cd ..
    rm -rf yay/
    ```
+Reboot because somewhere in this process, the network often goes down.
+   ```
+   sudo reboot
+   ```
 
 ## Install powerpill
    ```
