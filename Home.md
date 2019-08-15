@@ -13,7 +13,7 @@ Insert the microSD card into a Raspberry Pi 4 with an ethernet cable connected. 
    ```
    pacman-key --init
    pacman-key --populate archlinuxarm
-   pacman -Syuu
+   pacman -Syyuu
    ```
 * Enable bash auto-completion to make the remaining commands easier to type.
    ```
