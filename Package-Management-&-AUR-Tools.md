@@ -28,3 +28,9 @@ Reboot because somewhere in this process, the network often goes down.
    ```
    yay -S powerpill
    ```
+
+In the event of a GPG key error, specify a new keyserver, then try again. Execute the below commands as your user, not as root.
+```
+cp /etc/pacman.d/gnupg/gpg.conf ~/.gnupg/gpg.conf
+echo "keyserver keyserver.ubuntu.com" > ~/.gnupg/gpg.conf
+```
