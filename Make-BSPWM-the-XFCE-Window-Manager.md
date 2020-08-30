@@ -12,4 +12,10 @@ Then navigate to _Applications > Settings > Session and Startup > Sessions_ and 
 sudo powerpill -S bspwm sxhkd
 ```
 
-Configuration files are loaded from `~/.config/bspwm/bspwmrc` and `~/.config/sxhkd/sxhkdrc`. Copy in some configuration files.
+Configuration files are loaded from `~/.config/bspwm/bspwmrc` and `~/.config/sxhkd/sxhkdrc`. Copy in some configuration files. Sample files in the [configs](https://github.com/jtmorris/RPi4-Arch-Install/tree/master/configs) directory of this repository.
+
+## Set BSPWM As Window Manager
+```
+xfconf-query -c xfce4-session -p /sessions/Failsafe/Client0_Command -t string -sa xfsettingsd
+xfconf-query -c xfce4-session -p /sessions/Failsafe/Client1_Command -t string -sa bspwm
+```
