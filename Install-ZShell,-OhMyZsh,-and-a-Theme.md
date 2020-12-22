@@ -8,3 +8,11 @@ cd ~/.oh-my-zsh/custom/themes/
 curl -O https://raw.githubusercontent.com/caiogondim/bullet-train-oh-my-zsh-theme/master/bullet-train.zsh-theme
 ```
 Edit `~/.zshrc` and change line to `ZSH_THEME="bullet-train"`.
+
+
+***
+
+If glyphs and symbols are not showing properly, make sure the LC_CTYPE is UTF-8 by running the following command as your user.
+```
+export LC_CTYPE="en_US.UTF-8"
+```
